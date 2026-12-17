@@ -1,0 +1,20 @@
+{
+  "task": "stack_blocks",
+  "seed": 1101002,
+  "control_ticks": 7783,
+  "actuator_samples": 77830,
+  "motrix_dt_s": 0.002,
+  "max_lifts_mm": [
+    96.29,
+    85.3,
+    117.21
+  ],
+  "block_center_errors_mm": [
+    0.598,
+    0.352,
+    0.347
+  ],
+  "arms_home": true,
+  "stack_predicate": true,
+  "official_evaluation": false
+}

@@ -1,0 +1,19 @@
+urdf_path: "./panda.urdf"
+srdf_path: "./panda.srdf"
+ee_joints: "panda_hand_joint"
+ee_link: "panda_hand"
+ee_type: "gripper"
+arm_joints_name: ['panda_joint1', 'panda_joint2', 'panda_joint3', 'panda_joint4', 'panda_joint5', 'panda_joint6', 'panda_joint7']
+gripper_joints_name: ['panda_finger_joint1', 'panda_finger_joint2']
+gripper_move:
+    base: "panda_finger_joint1"
+    sign: 1.0
+    mimic: ["panda_finger_joint2", 1., 0.]
+gripper_bias: 0.102
+gripper_scale: [-0.01, 0.04]
+delta_matrix: [[0,0,1],[0,-1,0],[1,0,0]]
+global_trans_matrix: [[1,0,0],[0,-1,0],[0,0,-1]]
+dual_arm: False
+base_link: "panda_link0"
+grasp_camera_reference_axis: [1, 0, 0] # in base_link frame
+rotate_lim: [0.0, 0.8]

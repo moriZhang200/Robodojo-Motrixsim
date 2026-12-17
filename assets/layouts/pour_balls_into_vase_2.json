@@ -1,0 +1,573 @@
+{
+    "Rigid": {
+        "cup": [
+            {
+                "category": "cup",
+                "category_idx": 6,
+                "group": null,
+                "xlim": [
+                    -0.4,
+                    0.4
+                ],
+                "ylim": [
+                    -0.2,
+                    0.05
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "cup",
+                "default_pos": [
+                    -0.2831779071793079,
+                    -0.09929200792284221,
+                    0.8009000000000001
+                ],
+                "default_ori": [
+                    0.8990960777912206,
+                    0.0,
+                    0.0,
+                    0.43775134825656836
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.15,
+                    "type": "rigid"
+                },
+                "visual": {}
+            }
+        ],
+        "sphere": [
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_0",
+                "default_pos": [
+                    -0.28286821962154435,
+                    -0.08521311967533265,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.9262781936418466,
+                    0.0,
+                    0.0,
+                    0.3768404277457472
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_1",
+                "default_pos": [
+                    -0.2931439847298064,
+                    -0.0937327341427001,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.857304911830805,
+                    0.0,
+                    0.0,
+                    0.5148089821970627
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_2",
+                "default_pos": [
+                    -0.2708851158537893,
+                    -0.08799743188271747,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.997331955837613,
+                    0.0,
+                    0.0,
+                    0.0729997935964319
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_3",
+                "default_pos": [
+                    -0.2884582052934276,
+                    -0.09483158731263844,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.9321930689873312,
+                    0.0,
+                    0.0,
+                    0.3619614373548387
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_4",
+                "default_pos": [
+                    -0.28574954864230895,
+                    -0.08071370840144822,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.8815827953930595,
+                    0.0,
+                    0.0,
+                    0.472029421611576
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_5",
+                "default_pos": [
+                    -0.28769731237246643,
+                    -0.09978063286865392,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.8260488912108086,
+                    0.0,
+                    0.0,
+                    -0.5635984646265406
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "sphere",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.02,
+                    0.02
+                ],
+                "ylim": [
+                    -0.02,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 75,
+                "rotate_rand": true,
+                "relative_plane": "cup",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "enforce",
+                "need_check_stable": false,
+                "label": "sphere_6",
+                "default_pos": [
+                    -0.29446562944357196,
+                    -0.1191335462683639,
+                    0.8349000000000001
+                ],
+                "default_ori": [
+                    0.8739003903174859,
+                    0.0,
+                    0.0,
+                    0.4861050378292183
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.05,
+                    "type": "rigid"
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Geometry": {
+        "vase": [
+            {
+                "category": "vase",
+                "category_idx": 3,
+                "group": null,
+                "xlim": [
+                    -0.35,
+                    0.35
+                ],
+                "ylim": [
+                    -0.12,
+                    0.05
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 45,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "vase",
+                "default_pos": [
+                    0.24038615446174527,
+                    0.00970575495628248,
+                    0.8405
+                ],
+                "default_ori": [
+                    0.981731117644575,
+                    0.0,
+                    0.0,
+                    0.1902735206179083
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.5,
+                    "type": "geometry"
+                },
+                "visual": {}
+            }
+        ],
+        "camera_stand": [
+            {
+                "category": "camera_stand",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    0.0,
+                    0.0
+                ],
+                "ylim": [
+                    -0.47,
+                    -0.47
+                ],
+                "zlim": [
+                    0.715,
+                    0.715
+                ],
+                "qpos": [
+                    0.707,
+                    -0.707,
+                    0.0,
+                    0.0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Ground",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "camera_stand",
+                "default_pos": [
+                    0.0,
+                    -0.47,
+                    0.765
+                ],
+                "default_ori": [
+                    0.707,
+                    -0.707,
+                    0.0,
+                    0.0
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "type": "geometry",
+                    "mass": 0.05
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Room": {
+        "default": "Simple_Room_nolight",
+        "default_pos": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "scale": [
+            0.5,
+            0.5,
+            0.5
+        ]
+    },
+    "Table": {
+        "default": "material_0122",
+        "scale": [
+            1.4,
+            1.1,
+            0.05
+        ],
+        "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+        ],
+        "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    "Ground": {
+        "geometry": "cube",
+        "thickness": 0.1,
+        "axis": "Z",
+        "default_pos": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+        },
+        "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+        }
+    },
+    "Background": {
+        "intensity": 1000,
+        "category_name": "brown_photostudio_02_4k.hdr"
+    }
+}

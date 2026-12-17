@@ -1,0 +1,355 @@
+{
+    "physics": {
+        "type": "garment",
+        "scale": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "particle_system": {
+            "particle_system_enabled": true,
+            "enable_ccd": true,
+            "solver_position_iteration_count": 32,
+            "max_depenetration_velocity": null,
+            "global_self_collision_enabled": true,
+            "non_particle_collision_enabled": true,
+            "contact_offset": 0.008,
+            "rest_offset": 0.004,
+            "particle_contact_offset": 0.005,
+            "fluid_rest_offset": 0.0025,
+            "solid_rest_offset": 0.0025,
+            "wind": null,
+            "max_neighborhood": null,
+            "max_velocity": 5.0
+        },
+        "particle_material": {
+            "adhesion": 0.1,
+            "adhesion_offset_scale": 0.0,
+            "cohesion": 0.0,
+            "particle_adhesion_scale": 0.2,
+            "particle_friction_scale": 0.6,
+            "drag": 0.0,
+            "lift": 0.0,
+            "friction": 0.5,
+            "damping": 0.05,
+            "gravity_scale": 2,
+            "viscosity": null,
+            "vorticity_confinement": null,
+            "surface_tension": null
+        },
+        "garment_config": {
+            "particle_mass": 0.01,
+            "self_collision": true,
+            "self_collision_filter": true,
+            "stretch_stiffness": 100000000.0,
+            "bend_stiffness": 5000.0,
+            "shear_stiffness": 5000.0,
+            "spring_damping": 10.0
+        },
+        "mass": 0.05
+    },
+    "visual": {
+        "visible": true,
+        "material_usd_folder": "$Robodojo_ASSETS/Material/Garment/train"
+    },
+    "geometry": {
+        "faces": 20622,
+        "vertices": 10410,
+        "aligned_bbox": {
+            "vertices": [
+                [
+                    -0.2526,
+                    -0.1635,
+                    -0.0792
+                ],
+                [
+                    -0.2526,
+                    -0.1635,
+                    0.1257
+                ],
+                [
+                    -0.2526,
+                    0.1643,
+                    -0.0792
+                ],
+                [
+                    -0.2526,
+                    0.1643,
+                    0.1257
+                ],
+                [
+                    0.2518,
+                    -0.1635,
+                    -0.0792
+                ],
+                [
+                    0.2518,
+                    -0.1635,
+                    0.1257
+                ],
+                [
+                    0.2518,
+                    0.1643,
+                    -0.0792
+                ],
+                [
+                    0.2518,
+                    0.1643,
+                    0.1257
+                ]
+            ],
+            "extents": [
+                0.5044,
+                0.3278,
+                0.2049
+            ]
+        },
+        "oriented_bbox": {
+            "vertices": [
+                [
+                    -0.2526,
+                    -0.1635,
+                    -0.0792
+                ],
+                [
+                    -0.2526,
+                    -0.1635,
+                    0.1257
+                ],
+                [
+                    -0.2526,
+                    0.1643,
+                    -0.0792
+                ],
+                [
+                    -0.2526,
+                    0.1643,
+                    0.1257
+                ],
+                [
+                    0.2518,
+                    -0.1635,
+                    -0.0792
+                ],
+                [
+                    0.2518,
+                    -0.1635,
+                    0.1257
+                ],
+                [
+                    0.2518,
+                    0.1643,
+                    -0.0792
+                ],
+                [
+                    0.2518,
+                    0.1643,
+                    0.1257
+                ]
+            ],
+            "extents": [
+                0.5044,
+                0.3278,
+                0.2049
+            ]
+        },
+        "radius": 0.2529
+    },
+    "active": {
+        "place": {
+            "up": {
+                "orientation": [
+                    0.9998,
+                    0.0172,
+                    0.0111,
+                    0.0008
+                ],
+                "projection_circle": {
+                    "center": [
+                        0.0014,
+                        -0.0691,
+                        -0.0765,
+                        0.9998,
+                        -0.0172,
+                        -0.0111,
+                        -0.0008
+                    ],
+                    "radius": 0.2522
+                },
+                "contact_circle": {
+                    "center": [
+                        0.0003,
+                        0.0327,
+                        -0.08,
+                        0.9998,
+                        -0.0172,
+                        -0.0111,
+                        -0.0008
+                    ],
+                    "radius": 0.0181
+                }
+            }
+        }
+    },
+    "uuid": "24e87332-13a0-40a1-8e0c-e605cef876f0",
+    "passive": {
+        "functional": {
+            "left_shoulder": {
+                "id": [
+                    3200
+                ],
+                "qpos": [
+                    [
+                        0.42660009293331824,
+                        -0.8194911538891423,
+                        0.3394443501856599,
+                        -0.17670354420260317
+                    ]
+                ]
+            },
+            "right_shoulder": {
+                "id": [
+                    4358
+                ],
+                "qpos": [
+                    [
+                        0.38302222155948906,
+                        -0.8375416992315327,
+                        -0.383022221559489,
+                        0.0714972561125547
+                    ]
+                ]
+            },
+            "left_sleeve": {
+                "id": [
+                    5220
+                ],
+                "qpos": [
+                    [
+                        5.657130561438501e-17,
+                        0.9238795325112867,
+                        -0.3826834323650898,
+                        -2.3432602026631493e-17
+                    ]
+                ]
+            },
+            "right_sleeve": {
+                "id": [
+                    6484
+                ],
+                "qpos": [
+                    [
+                        5.657130561438501e-17,
+                        0.9238795325112867,
+                        0.3826834323650898,
+                        2.3432602026631493e-17
+                    ]
+                ]
+            },
+            "left_sleeve_below": {
+                "id": [
+                    5126
+                ],
+                "qpos": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ]
+            },
+            "right_sleeve_below": {
+                "id": [
+                    6821
+                ],
+                "qpos": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ]
+            },
+            "left_chest": {
+                "id": [
+                    3397
+                ],
+                "qpos": [
+                    [
+                        0.18301270189221933,
+                        -0.6830127018922194,
+                        -0.6830127018922193,
+                        0.1830127018922193
+                    ]
+                ]
+            },
+            "right_chest": {
+                "id": [
+                    4738
+                ],
+                "qpos": [
+                    [
+                        0.18301270189221933,
+                        -0.6830127018922194,
+                        0.6830127018922193,
+                        -0.1830127018922193
+                    ]
+                ]
+            },
+            "left_hem": {
+                "id": [
+                    435
+                ],
+                "qpos": [
+                    [
+                        5.657130561438501e-17,
+                        0.9238795325112867,
+                        -0.3826834323650898,
+                        -2.3432602026631493e-17
+                    ]
+                ]
+            },
+            "right_hem": {
+                "id": [
+                    1440
+                ],
+                "qpos": [
+                    [
+                        5.657130561438501e-17,
+                        0.9238795325112867,
+                        0.3826834323650898,
+                        2.3432602026631493e-17
+                    ]
+                ]
+            },
+            "left_waist": {
+                "id": [
+                    924
+                ],
+                "qpos": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ]
+            },
+            "right_waist": {
+                "id": [
+                    1961
+                ],
+                "qpos": [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                ]
+            }
+        }
+    }
+}

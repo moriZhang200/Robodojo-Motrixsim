@@ -1,0 +1,281 @@
+{
+  "task_count": 54,
+  "process_score_count": 34,
+  "support_loaders_replaced": [
+    "play_tic_tac_toe",
+    "make_kong",
+    "imitate_sorting_sequence"
+  ],
+  "tasks": {
+    "stack_blocks": {
+      "sha256": "50bd388f9e47002966fbb0146742467a820295b8686e0f86379f0efbcfffcc1b",
+      "methods": 7,
+      "process_score": true
+    },
+    "stack_blocks_by_language": {
+      "sha256": "36a83925f35c7a4caac5add328dd35cb1d346bad833d3064f455d88221e7a41e",
+      "methods": 6,
+      "process_score": true
+    },
+    "push_T": {
+      "sha256": "a01d753bc320ffbf492ccc29e5f7ab3b39e6c7d255cd25804db1934a30fa5b41",
+      "methods": 5,
+      "process_score": false
+    },
+    "align_blocks": {
+      "sha256": "c8597e96132cd7c9d30f3ae101f7bbe8ac28597b629599d75d442bbea4c6e74c",
+      "methods": 5,
+      "process_score": false
+    },
+    "arrange_largest_number": {
+      "sha256": "277acd20ae4345dc71267762e588b7b0343387c71685183890f044a4808b7a20",
+      "methods": 8,
+      "process_score": true
+    },
+    "build_tower": {
+      "sha256": "814cf6ffb459871e5cf49f4e127903dbfbc30926f33db71de0b84a71ab235d6e",
+      "methods": 19,
+      "process_score": true
+    },
+    "classify_objects": {
+      "sha256": "aef4333c088766375e21a928d53a9a93aaee285fecae41e22385acdc74dd11ac",
+      "methods": 10,
+      "process_score": true
+    },
+    "classify_objects_by_language": {
+      "sha256": "242a8f048f487eb174ef246be78613bbb5f153549ee11a2650412718cf3b36c9",
+      "methods": 11,
+      "process_score": true
+    },
+    "cover_blocks": {
+      "sha256": "9d14931b16842b93bea8abf9a07991a93a7e663b93c5fd1695108c8b922ab862",
+      "methods": 7,
+      "process_score": true
+    },
+    "deposit_coin": {
+      "sha256": "f9868ef827ec17b8db6c4650cc5d9a9e593d20d00ee822e2212ce229ec01fb61",
+      "methods": 6,
+      "process_score": true
+    },
+    "fasten_screws": {
+      "sha256": "2e187a28e33e44efb87baae6463b3ec35264ccd41e35c21a1be44f6361675185",
+      "methods": 9,
+      "process_score": true
+    },
+    "fill_egg_holder": {
+      "sha256": "506dfb772f8882ae53966e3580affde19c3c0f11591c78cc5f5b1d997ba04f7e",
+      "methods": 9,
+      "process_score": true
+    },
+    "fill_pen_holder": {
+      "sha256": "8706dce239487e078b21af0b95bcc5cd4eabdcdadcdcbc6400d6b138d982f1e6",
+      "methods": 9,
+      "process_score": true
+    },
+    "fold_clothes": {
+      "sha256": "ecea9c287d0579605330168e6f36734704fb14a6b1e5dec82b6f2ee3a56ec20a",
+      "methods": 6,
+      "process_score": true
+    },
+    "general_pickup": {
+      "sha256": "1a9eef7fe518f9d2c6805ad1a8f97c1045fa83726f84b9c63f67ffdfabbc40a7",
+      "methods": 5,
+      "process_score": false
+    },
+    "hang_mugs": {
+      "sha256": "4bc6586bd87de030b9c580fea2a45e7977c3b6a4d75cf3c43b546d349d42e906",
+      "methods": 9,
+      "process_score": true
+    },
+    "imitate_sorting_sequence": {
+      "sha256": "18400cb3c5f5103492819df2dcdf05a77916106e8a503cb62b4ee6cdbaa9305b",
+      "methods": 8,
+      "process_score": true
+    },
+    "insert_key": {
+      "sha256": "180978a2915744f0596fbca4ea0ad6dcb47dce005d43f06807249bc8b4d1a828",
+      "methods": 6,
+      "process_score": true
+    },
+    "insert_tubes": {
+      "sha256": "9a68795ddbd0b816ffd7627e673390ecd83594c0e9d374d4e3abf3435ad439e1",
+      "methods": 9,
+      "process_score": true
+    },
+    "make_kong": {
+      "sha256": "b9266689d65f9213b05219ad952344f9fd63be8892097ec0103af99791b245d5",
+      "methods": 8,
+      "process_score": false
+    },
+    "make_toast": {
+      "sha256": "1047f484a73d1f92304393879b51f87e33d661b6ad7937198352fe37a0d3233d",
+      "methods": 10,
+      "process_score": true
+    },
+    "match_and_pick_from_conveyor": {
+      "sha256": "53110b8a0c971bd3ae8878bfb7d0dcd9626bd9b610d4e7fc91772313b435a5c0",
+      "methods": 5,
+      "process_score": false
+    },
+    "organize_table": {
+      "sha256": "9e3057e70b8ad0b8cb553be6dec00d2b71fada6f4087edcb38fc56508f572dbd",
+      "methods": 12,
+      "process_score": true
+    },
+    "pack_objects_into_box": {
+      "sha256": "84a1cf1dd5e166f36291130f9d8cb5dfe4b3f4732a46674bef6374a7ea2d66be",
+      "methods": 12,
+      "process_score": true
+    },
+    "pick_from_conveyor_by_image": {
+      "sha256": "a0d29576d0aab8232d2fd3ebcc8c510e81c70b4cc04602a5be3e99ee2275e01d",
+      "methods": 5,
+      "process_score": false
+    },
+    "play_Xylophone": {
+      "sha256": "b7a4b0bc0457bcf55d714ca1867476fc4aabc53084adfc78d3ff5d1437bf7847",
+      "methods": 5,
+      "process_score": false
+    },
+    "play_stacking_toy": {
+      "sha256": "23361329ee7efe330da1f1c241415205bafed2b6c082a913659d868a80d338c3",
+      "methods": 12,
+      "process_score": true
+    },
+    "play_tic_tac_toe": {
+      "sha256": "8f75ebfe55c997ad9bd3b342db46e843e87397db94356f31cadcbe0cb483bca7",
+      "methods": 12,
+      "process_score": true
+    },
+    "plug_in_charger": {
+      "sha256": "aaa59ade46dc54f430e1148e3f6fae487970cd29eb2c07b5ff7b4045edb831b6",
+      "methods": 5,
+      "process_score": false
+    },
+    "pour_balls_into_vase": {
+      "sha256": "eae388b93ec196c401f76bbab3b0119cb2164f90bece0225d4fb925d3f2b73ab",
+      "methods": 5,
+      "process_score": false
+    },
+    "pour_by_language": {
+      "sha256": "f7a15a7fca2c649a7918d68960ede27e667f409a339b668dd9876db890724cfb",
+      "methods": 6,
+      "process_score": true
+    },
+    "pour_liquid_into_cup": {
+      "sha256": "73f8c91b57c352fdc1e7ba3fe5354b3c10e4156d8e5ba777762ad0fa1aff5663",
+      "methods": 5,
+      "process_score": false
+    },
+    "press_by_number": {
+      "sha256": "006f969087c00c417a63875a9de153f698c52d1f1ca0caf0aa16076aa15059c5",
+      "methods": 5,
+      "process_score": false
+    },
+    "put_bottles_into_dustbin": {
+      "sha256": "3ba6e19df0c5ff19ba961092f031ce14e91e72a9a4a5934eece6000a1ffa1c48",
+      "methods": 9,
+      "process_score": true
+    },
+    "solve_equation": {
+      "sha256": "e287a2f36b82b28e8ca7824f63b1b723b02972ea6dfc115ff32b2882729751f7",
+      "methods": 10,
+      "process_score": false
+    },
+    "sort_nesting_dolls_by_size": {
+      "sha256": "1838fa6b515bad3796895cb5c1883c6a42789b7dada5434765764600e70beb49",
+      "methods": 6,
+      "process_score": false
+    },
+    "stack_bowls": {
+      "sha256": "022c129ec3493183b1a26688a0402f5a00a1546ae011999e9c19f4c0029e2b7d",
+      "methods": 6,
+      "process_score": true
+    },
+    "store_laptop_and_headphones": {
+      "sha256": "2bee4e31f0594900629fe7f43266e16fecb310b152930ce51524507136809a92",
+      "methods": 6,
+      "process_score": true
+    },
+    "store_tools_in_toolbox": {
+      "sha256": "2969fc3eb171560b3c0bcea62b9f38b8b35f3aecc9bcc7085c3b1cec365b48fc",
+      "methods": 12,
+      "process_score": true
+    },
+    "swap_T": {
+      "sha256": "57fc289b3957caa454e1d8e005e3a57c973d6ab40121845c94799e61e4bfafdf",
+      "methods": 5,
+      "process_score": false
+    },
+    "swap_blocks": {
+      "sha256": "08ed24ae9dff27f4e5c850161a02f62ce237859c096d9b06a853a7890e0ad4ed",
+      "methods": 5,
+      "process_score": false
+    },
+    "sweep_blocks": {
+      "sha256": "65786217e199c1e2b26ec8e2c232bf98ecb304a20939d0908fe12bc41e990614",
+      "methods": 5,
+      "process_score": false
+    },
+    "arrange_largest_number_random": {
+      "sha256": "01757509978663bf7c0c95059e8ae18d45b8fe0953f6b54540e2bd6bf141182e",
+      "methods": 8,
+      "process_score": true
+    },
+    "fold_clothes_random": {
+      "sha256": "9e40abe3f7201a8c13961edc1ca8075260c315584d3d6b93fa1df966d13d1e88",
+      "methods": 6,
+      "process_score": true
+    },
+    "hang_mugs_random": {
+      "sha256": "ebfa4a95deb954aa7a9063a07fe366cb5ea1835d3f52342b10d531225dfeee92",
+      "methods": 9,
+      "process_score": true
+    },
+    "make_toast_random": {
+      "sha256": "69fb879b89e98f7369971834eb6d1b95c5a65f5ffe978b2cffae0b12c6b756ca",
+      "methods": 10,
+      "process_score": true
+    },
+    "pack_objects_into_box_random": {
+      "sha256": "4db259a1b97cdcc39ebc9794244fadc79d31c4ae64069c9b11a233356fcb655c",
+      "methods": 12,
+      "process_score": true
+    },
+    "pour_liquid_into_cup_random": {
+      "sha256": "a1c4097b6e34b2c62885b3a9c7d2584a93d9e296dc41d311a80c2e6d541d53af",
+      "methods": 5,
+      "process_score": false
+    },
+    "push_T_random": {
+      "sha256": "dc8d9c8e0d2e8dfffa2b7d433a8278c0eaf707cc4861b15035364c2e70061dab",
+      "methods": 5,
+      "process_score": false
+    },
+    "sort_nesting_dolls_by_size_random": {
+      "sha256": "b793ab5bd32bd2c10bd46874440904837f9c4e290e7508b06426e2e96425709a",
+      "methods": 6,
+      "process_score": false
+    },
+    "stack_blocks_random": {
+      "sha256": "19d4e5cd693e068ad64de75cbcd24977ab8d39e22fa17362a391dcd733bc9bb5",
+      "methods": 7,
+      "process_score": true
+    },
+    "stack_bowls_random": {
+      "sha256": "a0e20469eb44a9ee98650d09386814c1df5264c68ec139f06aabf0c86f092514",
+      "methods": 6,
+      "process_score": true
+    },
+    "store_laptop_and_headphones_random": {
+      "sha256": "58c3c5113054a379214d64ae406ed8dde99603cf684ce9cd8c7bcb72ed334382",
+      "methods": 6,
+      "process_score": true
+    },
+    "sweep_blocks_random": {
+      "sha256": "68b6127038322cf001d5f614060b8a1d96e64a49efddfcdcae91127d5c206bc5",
+      "methods": 5,
+      "process_score": false
+    }
+  }
+}

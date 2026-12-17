@@ -1,0 +1,17 @@
+*.py text eol=lf
+*.md text eol=lf
+*.command text eol=lf
+RoboDojo[[:space:]]X5.app/Contents/MacOS/RoboDojo text eol=lf
+*.icns binary
+*.jpg binary
+*.png binary
+*.gif binary
+*.npz binary
+*.stl binary
+*.STL binary
+*.obj -text -diff linguist-generated
+assets/** linguist-vendored
+dojo_rules/tasks/** linguist-vendored
+dojo_rules/func_parser.py linguist-vendored
+dojo_rules/reward_manager.py linguist-vendored
+dojo_rules/transformer.py linguist-vendored

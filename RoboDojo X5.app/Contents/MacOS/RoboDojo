@@ -1,0 +1,5 @@
+#!/bin/zsh
+set -eu
+cd "${0:A:h}/../../.."
+mkdir -p results
+exec /usr/bin/arch -arm64 "$PWD/.venv/bin/python" -u play.py --menu "$@" >> results/desktop.log 2>&1

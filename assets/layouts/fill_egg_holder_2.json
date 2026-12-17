@@ -1,0 +1,434 @@
+{
+    "Rigid": {
+        "egg": [
+            {
+                "category": "egg",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.1,
+                    0.1
+                ],
+                "ylim": [
+                    -0.1,
+                    0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 45,
+                "rotate_rand": true,
+                "relative_plane": "egg_basket/egg_basket/0",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "target0",
+                "default_pos": [
+                    0.19177838525182322,
+                    -0.145044020175515,
+                    0.7952535477747441
+                ],
+                "default_ori": [
+                    0.704347236483885,
+                    -0.01703842732572089,
+                    0.6591033893484032,
+                    -0.2630349493911937
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.3,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "egg",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.1,
+                    0.1
+                ],
+                "ylim": [
+                    -0.1,
+                    0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 45,
+                "rotate_rand": true,
+                "relative_plane": "egg_basket/egg_basket/0",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "target1",
+                "default_pos": [
+                    0.1383793877978293,
+                    -0.23167271243677312,
+                    0.7952535477747441
+                ],
+                "default_ori": [
+                    0.6656818807306781,
+                    0.06597452611633985,
+                    0.6560144417312862,
+                    -0.34951401661532944
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.3,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "egg",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.1,
+                    0.1
+                ],
+                "ylim": [
+                    -0.1,
+                    0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 45,
+                "rotate_rand": true,
+                "relative_plane": "egg_basket/egg_basket/0",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "target2",
+                "default_pos": [
+                    0.18721483276354217,
+                    -0.20548636300693573,
+                    0.7952535477747441
+                ],
+                "default_ori": [
+                    0.7073716310404167,
+                    -0.024736090075429998,
+                    0.6588594020760931,
+                    -0.25478969708945154
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.3,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "egg",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.1,
+                    0.1
+                ],
+                "ylim": [
+                    -0.1,
+                    0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 45,
+                "rotate_rand": true,
+                "relative_plane": "egg_basket/egg_basket/0",
+                "place_tag": null,
+                "margin": 0,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "target3",
+                "default_pos": [
+                    0.11776195788289139,
+                    -0.178129452388884,
+                    0.7952535477747441
+                ],
+                "default_ori": [
+                    0.7355000299481474,
+                    -0.36804761371143635,
+                    0.5470361413084185,
+                    0.1559875638952923
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.3,
+                    "type": "rigid"
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Geometry": {
+        "egg_basket": [
+            {
+                "category": "egg_basket",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.4,
+                    0.4
+                ],
+                "ylim": [
+                    -0.2,
+                    -0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 30,
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "egg_basket",
+                "default_pos": [
+                    0.1621899617858027,
+                    -0.19141053990921972,
+                    0.8207
+                ],
+                "default_ori": [
+                    0.9842972220987594,
+                    0.0,
+                    0.0,
+                    -0.1765190600718963
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.15,
+                    "size": [
+                        0.276,
+                        0.276,
+                        0.11
+                    ],
+                    "type": "geometry"
+                },
+                "visual": {}
+            }
+        ],
+        "camera_stand": [
+            {
+                "category": "camera_stand",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    0.0,
+                    0.0
+                ],
+                "ylim": [
+                    -0.47,
+                    -0.47
+                ],
+                "zlim": [
+                    0.715,
+                    0.715
+                ],
+                "qpos": [
+                    0.707,
+                    -0.707,
+                    0.0,
+                    0.0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Ground",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "camera_stand",
+                "default_pos": [
+                    0.0,
+                    -0.47,
+                    0.765
+                ],
+                "default_ori": [
+                    0.707,
+                    -0.707,
+                    0.0,
+                    0.0
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "type": "geometry",
+                    "mass": 0.05
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Articulation": {
+        "egg_holder": [
+            {
+                "category": "egg_holder",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.05,
+                    0.05
+                ],
+                "ylim": [
+                    -0.2,
+                    -0.1
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "egg_holder",
+                "default_pos": [
+                    -0.043218926902436755,
+                    -0.1767986512870488,
+                    0.7655888032422532
+                ],
+                "default_ori": [
+                    0.9999946300432551,
+                    -0.0022999876490994867,
+                    -0.0022999876490994867,
+                    0.00039999785201730206
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "fixed_base": false,
+                    "type": "articulation",
+                    "mass": 0.1
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Room": {
+        "default": "Simple_Room_nolight",
+        "default_pos": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "scale": [
+            0.5,
+            0.5,
+            0.5
+        ]
+    },
+    "Table": {
+        "default": "material_0122",
+        "scale": [
+            1.4,
+            1.1,
+            0.05
+        ],
+        "default_pos": [
+            0.0,
+            -0.05,
+            0.74
+        ],
+        "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    "Ground": {
+        "geometry": "cube",
+        "thickness": 0.1,
+        "axis": "Z",
+        "default_pos": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+        },
+        "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+        }
+    },
+    "Background": {
+        "intensity": 1000,
+        "category_name": "brown_photostudio_02_4k.hdr"
+    }
+}

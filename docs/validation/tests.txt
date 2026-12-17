@@ -1,0 +1,31 @@
+Python 3.11 on Apple Silicon macOS, fresh checkout and virtual environment
+python -m unittest -v test_controls test_scenes
+
+test_both_arms_and_rotation_about_tcp (test_controls.Controls.test_both_arms_and_rotation_about_tcp) ... Motphys profiler initialized: disabled
+ok
+test_focus_loss_and_pause (test_controls.Controls.test_focus_loss_and_pause) ... ok
+test_gallery_and_details (test_controls.Controls.test_gallery_and_details) ... ok
+test_graphics_toggle_keeps_attempt (test_controls.Controls.test_graphics_toggle_keeps_attempt) ... ok
+test_keyboard_button_sequence (test_controls.Controls.test_keyboard_button_sequence) ... ok
+test_keyboard_ordered_stack (test_controls.Controls.test_keyboard_ordered_stack) ... ok
+test_keyboard_overpress_fails_and_reset_clears (test_controls.Controls.test_keyboard_overpress_fails_and_reset_clears) ... ok
+test_keyboard_pickup (test_controls.Controls.test_keyboard_pickup) ... ok
+test_keyboard_push_t (test_controls.Controls.test_keyboard_push_t) ... ok
+test_keyboard_stack (test_controls.Controls.test_keyboard_stack) ... ok
+test_original_layouts_and_push (test_controls.Controls.test_original_layouts_and_push) ... ok
+test_all_opponent_moves (test_scenes.Scenes.test_all_opponent_moves) ... ok
+test_belt_transports_objects (test_scenes.Scenes.test_belt_transports_objects) ... ok
+test_catalog_and_assets (test_scenes.Scenes.test_catalog_and_assets) ... ok
+test_cloth_pinch_lift_and_release (test_scenes.Scenes.test_cloth_pinch_lift_and_release) ... ok
+test_demonstration_and_discard (test_scenes.Scenes.test_demonstration_and_discard) ... ok
+test_pour_capture_and_spill (test_scenes.Scenes.test_pour_capture_and_spill) ... ok
+test_push_violation (test_scenes.Scenes.test_push_violation) ... ok
+test_slots (test_scenes.Scenes.test_slots) ... ok
+test_timeout_and_no_false_pass (test_scenes.Scenes.test_timeout_and_no_false_pass) ... ok
+test_toast_partial_and_full_credit (test_scenes.Scenes.test_toast_partial_and_full_credit) ... 2026-12-17T07:25:08.512346Z  WARN motrixsim_mesh_cooking::toolkit::diag: mesh cooking fallback summary: tiny_degenerate_gate_box_kept=3 (e.g. mesh "assets/objects/Articulation/toaster/00002/clink_2_0.stl#0" hit the tiny/degenerate gate; kept the box fallback collider)
+ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 30.458s
+
+OK
